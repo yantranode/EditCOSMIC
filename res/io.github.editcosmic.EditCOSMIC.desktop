@@ -1,0 +1,13 @@
+[Desktop Entry]
+Name=EditCOSMIC
+GenericName=Plain Text Editor
+Comment=Fast, lightweight, native plain-text and code editor for COSMIC
+Exec=editcosmic %F
+Icon=io.github.editcosmic.EditCOSMIC
+Terminal=false
+Type=Application
+StartupNotify=true
+StartupWMClass=io.github.editcosmic.EditCOSMIC
+Categories=COSMIC;Utility;TextEditor;
+Keywords=Text;Editor;Code;Plain;Markdown;Notes;CotEditor;
+MimeType=text/plain;text/markdown;text/x-markdown;text/html;text/css;text/javascript;application/javascript;application/json;application/toml;text/x-toml;application/x-yaml;text/yaml;text/x-python;text/x-rust;text/x-shellscript;application/x-shellscript;application/xml;text/xml;application/x-zerosize;

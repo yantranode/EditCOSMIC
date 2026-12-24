@@ -1,0 +1,32 @@
+[package]
+name = "editcosmic"
+version = "0.1.0"
+edition = "2021"
+description = "A fast, lightweight, native plain-text editor for Pop!_OS COSMIC inspired by CotEditor."
+license = "MPL-2.0"
+repository = "https://github.com/yantranode/EditCOSMIC"
+
+[[bin]]
+name = "editcosmic"
+path = "src/main.rs"
+
+[dependencies]
+libcosmic = { git = "https://github.com/pop-os/libcosmic.git", rev = "ea55b4848667f4ade977f81b302cf72e6a99e9b4", features = [
+    "winit",
+    "tokio",
+    "xdg-portal",
+    "a11y",
+    "wgpu",
+    "wayland",
+    "multi-window",
+] }
+tokio = { version = "1", features = ["fs", "io-util"] }
+regex = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+two-face = { version = "0.4", default-features = false, features = ["syntect-default-fancy"] }
+url = "2"
+
+[profile.release]
+lto = "thin"
+strip = true

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#222a33"/>
+      <stop offset="100%" stop-color="#171d24"/>
+    </linearGradient>
+    <linearGradient id="sheet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f6f8fa"/>
+      <stop offset="100%" stop-color="#e5eaf0"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4fd2e3"/>
+      <stop offset="100%" stop-color="#209ab8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded COSMIC tile -->
+  <rect x="8" y="8" width="112" height="112" rx="26" fill="url(#bg)" stroke="#3a4654" stroke-width="2"/>
+
+  <!-- Subtle folded paper sheet -->
+  <path d="M32 22 h46 l18 18 v60 a6 6 0 0 1 -6 6 H32 a6 6 0 0 1 -6 -6 V28 a6 6 0 0 1 6 -6 z"
+        fill="url(#sheet)"/>
+  <path d="M78 22 v14 a4 4 0 0 0 4 4 h14 z" fill="#cbd4de"/>
+
+  <!-- Minimal syntax-colored text lines -->
+  <rect x="38" y="42" width="22" height="5" rx="2.5" fill="#209ab8"/>
+  <rect x="64" y="42" width="18" height="5" rx="2.5" fill="#6e7f91"/>
+
+  <rect x="44" y="55" width="38" height="5" rx="2.5" fill="#3b4856"/>
+
+  <rect x="44" y="68" width="16" height="5" rx="2.5" fill="#e68a2e"/>
+  <rect x="64" y="68" width="20" height="5" rx="2.5" fill="#46a374"/>
+
+  <rect x="38" y="81" width="28" height="5" rx="2.5" fill="#6e7f91"/>
+
+  <!-- Crisp cursor bar -->
+  <rect x="70" y="79" width="3.5" height="9" rx="1.75" fill="url(#accent)"/>
+
+  <!-- COSMIC cyan accent ribbon -->
+  <rect x="26" y="22" width="5" height="84" rx="2.5" fill="url(#accent)"/>
+</svg>
