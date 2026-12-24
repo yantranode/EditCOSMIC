@@ -16,6 +16,18 @@
 
 ---
 
+## Screenshots
+
+| Editor (Nord Theme) |
+| :---: |
+| ![EditCOSMIC running with the Nord theme](res/screenshots/editor-nord.png) |
+
+| Settings & 12 Themes | Compact Menu |
+| :---: | :---: |
+| ![EditCOSMIC Settings with 12 live theme previews](res/screenshots/settings-themes.png) | ![EditCOSMIC overflow menu](res/screenshots/menu.png) |
+
+---
+
 ## Design Philosophy
 
 Clean, distraction-free, instant-launch plain-text editing—not a bloated IDE. Inspired by CotEditor:
